@@ -12,6 +12,7 @@ Cybersecurity graduate (MUET) and former SOC intern focused on **network securit
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
+| **[integrity-fabric](https://github.com/SalmanAhmed148/integrity-fabric)** *(Final Year Project)* | Decentralized digital forensic chain-of-custody prototype combining streamed SHA-256 hashing, AES-256-GCM encryption, IPFS storage, and a 2-of-3 Guardian quorum on a private Ethereum Clique PoA network. | `Python` `Solidity` `IPFS` `Flask` |
 | **[portdrift](https://github.com/SalmanAhmed148/portdrift)** | Tracks exposed network service and port changes over time, outputting structured JSONL telemetry for SIEM ingestion. | `Python` `Linux` `JSONL` |
 | **[shadow-ai-scanner](https://github.com/SalmanAhmed148/shadow-ai-scanner)** | Detects unauthorized AI service usage across Zeek logs, Suricata `eve.json`, and packet captures with diff tracking and HTML/Markdown reports. | `Python` `Zeek` `Suricata` |
 | **[wazuh-n8n-soar](https://github.com/SalmanAhmed148/wazuh-n8n-soar)** | Automates SSH brute-force alert enrichment and response by routing Wazuh alerts (Rule 5712) through n8n webhooks to Discord. | `Wazuh` `n8n` `Python` `Docker` |
